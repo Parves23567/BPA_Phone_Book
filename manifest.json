@@ -1,0 +1,22 @@
+{
+  "name": "স্টাফ ডিরেক্টরি",
+  "short_name": "ডিরেক্টরি",
+  "description": "স্টাফ যোগাযোগ ডিরেক্টরি",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f2f5f9",
+  "theme_color": "#1a3a5c",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://via.placeholder.com/192x192/1a3a5c/ffffff?text=SD",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://via.placeholder.com/512x512/1a3a5c/ffffff?text=SD",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
